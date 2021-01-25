@@ -1,3 +1,7 @@
+# 2021-01-25, Version 2.3.4(LTS), 
+
+++ Notable Changes
+
 + 增加 Hippy-React/Vue 引擎（context）销毁时 [destroyInstance事件](https://hippyjs.org/#/hippy-react/native-event?id=%e9%94%80%e6%af%81%e4%ba%8b%e4%bb%b6)
 > Added Hippy-React/Vue destroyInstance event when engine or context is destroyed
 
