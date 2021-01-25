@@ -1,4 +1,4 @@
-# 2021-01-25, Version 2.3.4(LTS), 
+# 2021-01-25, Version 2.3.4(LTS)
 
 ## Notable Changes
 
