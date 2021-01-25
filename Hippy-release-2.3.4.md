@@ -1,7 +1,7 @@
 + 增加 Hippy-React/Vue 引擎（context）销毁时 [destroyInstance事件](https://hippyjs.org/#/hippy-react/native-event?id=%e9%94%80%e6%af%81%e4%ba%8b%e4%bb%b6)
 > Added Hippy-React/Vue destroyInstance event when engine or context is destroyed
 
-+ 增加Android导航栏高度获取 [navigatorBarHeight](https://hippyjs.org/#/hippy-react/modules?id=dimensions) 
++ 增加Android导航栏高度获取 [Hippy-React: navigatorBarHeight](https://hippyjs.org/#/hippy-react/modules?id=dimensions) ，[Hippy-Vue: navigatorBarHeight](https://github.com/Tencent/Hippy/blob/master/examples/hippy-vue-demo/src/components/native-demos/demo-vue-native.vue#L73) 
 > Added navigatorBarHeight on Android
 
 ### Bug Fixes
