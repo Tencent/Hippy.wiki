@@ -8,7 +8,7 @@
 + 增加 iOS onInterceptPullUpEvent 属性
 > Add onInterceptPullUpEvent property for iOS
 
-+ 修复 Hippy-Vue AnimationSet子动画不销毁问题
++ 修复 Hippy-Vue animation set 子动画不销毁问题
 > Fix Hippy-Vue children of animation set not destroy bug
 
 ### Bug Fixes
