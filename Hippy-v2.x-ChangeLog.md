@@ -2,7 +2,7 @@
 
 ## Notable Changes
 
-+ 动态加载增加 http 模式支持，参考[使用说明](https://hippyjs.org/#/guide/dynamic-import)
++ 动态加载增加 HTTP 模式支持，参考[使用说明](https://hippyjs.org/#/guide/dynamic-import)
 > Add HTTP mode for dynamic import，view the [guidance](https://hippyjs.org/#/guide/dynamic-import)
 
 ### Bug Fixes
