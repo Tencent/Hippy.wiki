@@ -4,10 +4,6 @@ Hippy is a cross-platform development framework, aiming to help developers write
 
 Hippy is now applied in 27 Tencent apps such as Mobile QQ, Mobile QQ Browser, Tencent Video App, QQ Music App，reaching hundreds of millions of ordinary users.
 
-Homepage:
+Homepage:[hippyjs.org](https://hippyjs.org)
 
-[hippyjs.org](https://hippyjs.org)
-
-Notable changes: 
-
-[v2.x](https://github.com/Tencent/Hippy/wiki/Hippy-v2.x-ChangeLog)
+Notable changes: [v2.x](https://github.com/Tencent/Hippy/wiki/Hippy-v2.x-ChangeLog)
