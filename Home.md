@@ -7,4 +7,5 @@ Hippy is now applied in 27 Tencent apps such as Mobile QQ, Mobile QQ Browser, Te
 Our homepage is [hippyjs.org](https://hippyjs.org)
 
 Notable changes: 
+
 [v2.x](https://github.com/Tencent/Hippy/wiki/Hippy-v2.x-ChangeLog)
