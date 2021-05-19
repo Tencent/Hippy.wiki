@@ -6,7 +6,7 @@
 > Add console original JS api
 
 + iOS 修复 ViewPager onPageScroll 和 onPageSelected 数据准确性问题
-> iOS fix ViewPager onPageScroll & onPageSelected data precision
+> iOS fix ViewPager onPageScroll & onPageSelected data precision problem
 
 ### Bug Fixes
 
@@ -30,7 +30,7 @@
 > Android add ImageSpan onLoad-related events
 
 + Android 修正 ViewPager onPageScroll 数据准确性问题
-> Android fix ViewPager onPageScroll data precision
+> Android fix ViewPager onPageScroll data precision problem
 
 + iOS 修复 Animation 非线性插值器不生效问题
 > iOS fix Animation non-linear timing function type error 
