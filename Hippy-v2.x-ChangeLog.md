@@ -6,7 +6,7 @@
 > Hippy-Vue add [native modules](https://hippyjs.org/#/hippy-vue/vue-native).
 
 + Hippy-React 和 Hippy-Vue 在iOS上的批量渲染采用setTimeout兼容，解决 JSCore Promise 执行优先级问题
-> Hippy-React and Hippy-Vue apply setTimeout for batched rendering to solve JSCore Promise task executing priority on iOS. 
+> Hippy-React and Hippy-Vue apply setTimeout for batched rendering to solve JSCore Promise task executing priority issue on iOS. 
 
 ### Bug Fixes
 
