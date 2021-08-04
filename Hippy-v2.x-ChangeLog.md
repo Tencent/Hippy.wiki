@@ -8,7 +8,7 @@
 + 增加国际化 RTL 布局支持。[Hippy-React](https://hippyjs.org/#/hippy-react/modules?id=platform) [Hippy-Vue](https://hippyjs.org/#/hippy-vue/vue-native?id=localization) 
 > Support RTL Layout. [Hippy-React](https://hippyjs.org/#/hippy-react/modules?id=platform) [Hippy-Vue](https://hippyjs.org/#/hippy-vue/vue-native?id=localization)
 
-+ Android ListView 支持横向 `scrollToContentOffset` 方法 和 `onScroll` 事件。
++ Android 横向 ListView 支持 `scrollToContentOffset` 方法 和 `onScroll` 事件。
 >  Android add `scrollToContentOffset` api and `onScroll` event for horizontal ListView.
 
 + Android ListView/ScrollView 支持 `initialContentOffset` 属性。
