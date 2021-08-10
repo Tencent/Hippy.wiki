@@ -1,3 +1,28 @@
+# 2021-08-10, Version 2.8.2 & 2.8.1(LTS)
+
+## Notable Changes
+
++ 增加客户端本地图片支持，包括 backgroundImage、Image. [BackgroundImage](https://hippyjs.org/#/style/layout?id=backgroundimage) [HippyReact Image](https://hippyjs.org/#/hippy-react/components?id=image) (https://hippyjs.org/#/hippy-react/components?id=image) [HippyVue Image](https://hippyjs.org/#/hippy-vue/components?id=img)。
+> Support to load native local image, including BackgroundImage and Image. [BackgroundImage](https://hippyjs.org/#/style/layout?id=backgroundimage) [HippyReact Image](https://hippyjs.org/#/hippy-react/components?id=image) (https://hippyjs.org/#/hippy-react/components?id=image) [HippyVue Image](https://hippyjs.org/#/hippy-vue/components?id=img).
+
++ 修复线性渐变rgb格式解析。
+> Fix rgb format for linear-gradient parser
+
+### Bug Fixes
+
+* **android:** rtl text direction for ARABIC ([6ce4014](https://github.com/Tencent/Hippy/commit/6ce4014281dfbd62719a891090c1568a515fd7d9))
+* **android:** should draw image border ([c71d7dc](https://github.com/Tencent/Hippy/commit/c71d7dceea3cae00ee74fe08d546b6de1fdd7e37))
+* **core:** fix uri crash ([a2a9e86](https://github.com/Tencent/Hippy/commit/a2a9e8606fb3d1073759c999f3e4bd3675d75798))
+* **ios:** fix bug when hippyview uses local image ([4849c26](https://github.com/Tencent/Hippy/commit/4849c264581f5566b04823d77f4ad2df38344739))
+* **react,vue:** fix rgb format for linear-gradient parser ([1ae803c](https://github.com/Tencent/Hippy/commit/1ae803c9aa7eb77601d7f995b73c451e0a6971bc))
+
+
+### Features
+
+* **android:** support hpfile use in backgroundImage ([c4808c8](https://github.com/Tencent/Hippy/commit/c4808c8109b73a6d062e6c34e6634f8412c9b7e3))
+* **react:** add local img ([3d901a8](https://github.com/Tencent/Hippy/commit/3d901a8f7478a04bc7af16106e7e3bf5cb2a2752))
+
+
 # 2021-08-04, Version 2.8.0(LTS)
 
 ## Notable Changes
