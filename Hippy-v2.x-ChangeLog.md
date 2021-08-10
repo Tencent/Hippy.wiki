@@ -8,6 +8,9 @@
 + 修复线性渐变rgb格式解析。
 > Fix rgb format for linear-gradient parser
 
++ Android 修复 RTL 阿拉伯语多行文字方向问题。
+> Android fix RTL multiline text direction for ARABIC.
+
 ### Bug Fixes
 
 * **android:** rtl text direction for ARABIC ([6ce4014](https://github.com/Tencent/Hippy/commit/6ce4014281dfbd62719a891090c1568a515fd7d9))
