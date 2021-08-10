@@ -2,8 +2,8 @@
 
 ## Notable Changes
 
-+ 增加客户端本地图片支持，包括 backgroundImage、Image. [BackgroundImage](https://hippyjs.org/#/style/layout?id=backgroundimage) [HippyReact Image](https://hippyjs.org/#/hippy-react/components?id=image) (https://hippyjs.org/#/hippy-react/components?id=image) [HippyVue Image](https://hippyjs.org/#/hippy-vue/components?id=img)。
-> Support to load native local image, including BackgroundImage and Image. [BackgroundImage](https://hippyjs.org/#/style/layout?id=backgroundimage) [HippyReact Image](https://hippyjs.org/#/hippy-react/components?id=image) (https://hippyjs.org/#/hippy-react/components?id=image) [HippyVue Image](https://hippyjs.org/#/hippy-vue/components?id=img).
++ 增加客户端本地图片支持，包括 backgroundImage、Image. [BackgroundImage](https://hippyjs.org/#/style/layout?id=backgroundimage) | [HippyReact Image](https://hippyjs.org/#/hippy-react/components?id=image) | [HippyVue Image](https://hippyjs.org/#/hippy-vue/components?id=img)。
+> Support to load native local image, including BackgroundImage and Image. [BackgroundImage](https://hippyjs.org/#/style/layout?id=backgroundimage) | [HippyReact Image](https://hippyjs.org/#/hippy-react/components?id=image) | [HippyVue Image](https://hippyjs.org/#/hippy-vue/components?id=img).
 
 + 修复线性渐变rgb格式解析。
 > Fix rgb format for linear-gradient parser
