@@ -1,6 +1,6 @@
 # 2021-08-13, Version 2.8.3 & 2.8.4(LTS)
 
-## Notable Changes
+### Notable Changes
 
 + Support ui element module for devtools.
 
@@ -28,7 +28,7 @@
 
 # 2021-08-10, Version 2.8.2 & 2.8.1(LTS)
 
-## Notable Changes
+### Notable Changes
 
 + Support to load native local image, including BackgroundImage and Image. [BackgroundImage](https://hippyjs.org/#/style/layout?id=backgroundimage) | [HippyReact Image](https://hippyjs.org/#/hippy-react/components?id=image) | [HippyVue Image](https://hippyjs.org/#/hippy-vue/components?id=img).
 
@@ -53,7 +53,7 @@
 
 # 2021-08-04, Version 2.8.0(LTS)
 
-## Notable Changes
+### Notable Changes
 
 + Add [linear-gradient](https://hippyjs.org/#/style/layout?id=backgroundimage).
 
@@ -112,7 +112,7 @@
 
 # 2021-06-08, Version 2.7.0(LTS)
 
-## Notable Changes
+### Notable Changes
 
 + Hippy-Vue add [native modules](https://hippyjs.org/#/hippy-vue/vue-native).
 
@@ -146,7 +146,7 @@
 
 # 2021-05-19, Version 2.6.4(LTS)
 
-## Notable Changes
+### Notable Changes
 
 + Add console original JS api
 
@@ -165,7 +165,7 @@
 
 # 2021-05-17, Version 2.6.3(LTS)
 
-## Notable Changes
+### Notable Changes
 
 + Android support v8 serialization
 
@@ -213,7 +213,7 @@
 
 # 2021-04-26, Version 2.6.2(LTS)
 
-## Notable Changes
+### Notable Changes
 
 + Hippy-Vue add txt/span/img/a/label/p element touch event
 
@@ -240,7 +240,7 @@
 
 # 2021-04-22, Version 2.6.1(LTS)
 
-## Notable Changes
+### Notable Changes
 
 + build-scripts support to load local image
 
@@ -264,7 +264,7 @@
 
 # 2021-04-19, Version 2.6.0(LTS)
 
-## Notable Changes
+### Notable Changes
 
 + Support background color & text color transition animation, view the guidance [hippy-react](https://hippyjs.org/#/hippy-react/modules?id=animation) [hippy-vue](https://hippyjs.org/#/hippy-vue/external-components?id=animation)
 
@@ -320,7 +320,7 @@
 
 # 2021-04-07, Version 2.5.5(LTS)
 
-## Notable Changes
+### Notable Changes
 
 + Add HTTP mode for dynamic import，support setting import mode for each JS bundle globally or respectively, view the [guidance](https://hippyjs.org/#/guide/dynamic-import)
 
@@ -355,7 +355,7 @@
 
 # 2021-03-17, Version 2.5.4(LTS)
 
-## Notable Changes
+### Notable Changes
 
 + Adaptation for v89 Chrome dev tools
 
@@ -384,7 +384,7 @@
 
 # 2021-03-10, Version 2.5.3(LTS)
 
-## Notable Changes
+### Notable Changes
 
 + Avoid crash if jni method does not exist
 
@@ -407,7 +407,7 @@
 
 # 2021-03-08, Version 2.5.2(LTS)
 
-## Notable Changes
+### Notable Changes
 
 + Add Hippy-Vue Animation lifecycle hook and function
 
@@ -433,7 +433,7 @@
 
 # 2021-03-02, Version 2.5.1(LTS)
 
-## Notable Changes
+### Notable Changes
 
 + Add Android ListView overScrollEnabled support
 
@@ -454,7 +454,7 @@
 
 # 2021-02-25, Version 2.5.0(LTS)
 
-## Notable Changes
+### Notable Changes
 
 + Add Android gaussian blur property to image; Added Android night mode support
 
@@ -508,7 +508,7 @@
 
 # 2021-01-25, Version 2.3.4(LTS)
 
-## Notable Changes
+### Notable Changes
 
 + Add Hippy-React/Vue destroyInstance event when JS engine or context is destroyed. [destroyInstance event](https://hippyjs.org/#/hippy-react/native-event?id=%e9%94%80%e6%af%81%e4%ba%8b%e4%bb%b6)
 
