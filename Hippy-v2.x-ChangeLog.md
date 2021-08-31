@@ -1,15 +1,40 @@
+# 2021-08-13, Version 2.8.3 & 2.8.4(LTS)
+
+## Notable Changes
+
++ Support ui element module for devtools.
+
++ Fixed linearGradient problems.
+
++ Fix cookie sync, no need to call removeSessionCookie.
+
+### Bug Fixes
+
+* **android:** remove hasNavigationBar from DimensionsUtil ([dd05d26](https://github.com/Tencent/Hippy/commit/dd05d26b2b6bd1e77107a2e3d2e6649b9a70265a))
+* **android:** shuold call invalidate after reset props ([c85fc75](https://github.com/Tencent/Hippy/commit/c85fc7511a56b972921a7f5866e27105ea8dab3c))
+* **ios:** fix gradient backgroundcolor update error ([60ceae3](https://github.com/Tencent/Hippy/commit/60ceae3d879281dd03bb7cdeaf7ee3a0c3385622))
+* **react:** fixed linearGradient update not work ([96f7451](https://github.com/Tencent/Hippy/commit/96f74515a8cbb5b6f43682d6e15e9744bca1455a))
+* **android:** fixed gradle config ([9837afa](https://github.com/Tencent/Hippy/commit/9837afa2dc172a9ba63bac46fbf6bb19b5c5a8f4))
+
+
+### Features
+
+* **android:** add image type to HippyDrawable ([4e7d4ba](https://github.com/Tencent/Hippy/commit/4e7d4bae67c76a2d0b4b238b7f9dadacdae0cf9e))
+* **android:** fix cookie sync, no need to call removeSessionCookie ([6f7f766](https://github.com/Tencent/Hippy/commit/6f7f76607d43ddf709e130ade05833622576d602))
+* **android:** support ui element module for devtools ([1567572](https://github.com/Tencent/Hippy/commit/156757252261e7c1c78277ffe66199f6b817d185))
+* **hippy-react:** add nativeNode attributes info for debugging ([#923](https://github.com/Tencent/Hippy/issues/923)) ([6af97f7](https://github.com/Tencent/Hippy/commit/6af97f72872024b17e65f2c81aff66788bbd7e93))
+
+
+
 # 2021-08-10, Version 2.8.2 & 2.8.1(LTS)
 
 ## Notable Changes
 
-+ 增加客户端本地图片支持，包括 backgroundImage、Image. [BackgroundImage](https://hippyjs.org/#/style/layout?id=backgroundimage) | [HippyReact Image](https://hippyjs.org/#/hippy-react/components?id=image) | [HippyVue Image](https://hippyjs.org/#/hippy-vue/components?id=img)。
-> Support to load native local image, including BackgroundImage and Image. [BackgroundImage](https://hippyjs.org/#/style/layout?id=backgroundimage) | [HippyReact Image](https://hippyjs.org/#/hippy-react/components?id=image) | [HippyVue Image](https://hippyjs.org/#/hippy-vue/components?id=img).
++ Support to load native local image, including BackgroundImage and Image. [BackgroundImage](https://hippyjs.org/#/style/layout?id=backgroundimage) | [HippyReact Image](https://hippyjs.org/#/hippy-react/components?id=image) | [HippyVue Image](https://hippyjs.org/#/hippy-vue/components?id=img).
 
-+ 修复线性渐变rgb格式解析。
-> Fix rgb format for linear-gradient parser
++ Fix rgba format for linear-gradient parser
 
-+ Android 修复 RTL 阿拉伯语多行文字方向问题。
-> Android fix RTL multiline text direction for ARABIC.
++ Fix Android RTL multiline text direction for ARABIC.
 
 ### Bug Fixes
 
@@ -30,17 +55,13 @@
 
 ## Notable Changes
 
-+ 增加线性渐变色能力 [linear-gradient](https://hippyjs.org/#/style/layout?id=backgroundimage)。
->  Add [linear-gradient](https://hippyjs.org/#/style/layout?id=backgroundimage).
++ Add [linear-gradient](https://hippyjs.org/#/style/layout?id=backgroundimage).
 
-+ 增加国际化 RTL 布局支持。[Hippy-React](https://hippyjs.org/#/hippy-react/modules?id=platform) [Hippy-Vue](https://hippyjs.org/#/hippy-vue/vue-native?id=localization) 
-> Support RTL Layout. [Hippy-React](https://hippyjs.org/#/hippy-react/modules?id=platform) [Hippy-Vue](https://hippyjs.org/#/hippy-vue/vue-native?id=localization)
++ Support RTL Layout. [Hippy-React](https://hippyjs.org/#/hippy-react/modules?id=platform) [Hippy-Vue](https://hippyjs.org/#/hippy-vue/vue-native?id=localization)
 
-+ Android 横向 ListView 支持 `scrollToContentOffset` 方法 和 `onScroll` 事件。
->  Android add `scrollToContentOffset` api and `onScroll` event for horizontal ListView.
++ Android add `scrollToContentOffset` api and `onScroll` event for horizontal ListView.
 
-+ Android ListView/ScrollView 支持 `initialContentOffset` 属性。
->  Android support `initialContentOffset` attribute for ListView and ScrollView.
++ Android support `initialContentOffset` attribute for ListView and ScrollView.
 
 ### Bug Fixes
 
@@ -93,11 +114,9 @@
 
 ## Notable Changes
 
-+ Hippy-Vue 增加[终端模块能力](https://hippyjs.org/#/hippy-vue/vue-native)
-> Hippy-Vue add [native modules](https://hippyjs.org/#/hippy-vue/vue-native).
++ Hippy-Vue add [native modules](https://hippyjs.org/#/hippy-vue/vue-native).
 
-+ Hippy-React 和 Hippy-Vue 在iOS上的批量渲染采用setTimeout兼容，解决 JSCore Promise 执行优先级问题
-> Hippy-React and Hippy-Vue apply setTimeout for batched rendering to solve JSCore Promise task executing priority issue on iOS. 
++ Hippy-React and Hippy-Vue apply setTimeout for batched rendering to solve JSCore Promise task executing priority issue on iOS. 
 
 ### Bug Fixes
 
@@ -129,11 +148,9 @@
 
 ## Notable Changes
 
-+ console 支持 js 引擎原生方法
-> Add console original JS api
++ Add console original JS api
 
-+ iOS 修复 ViewPager onPageScroll 和 onPageSelected 数据准确性问题
-> iOS fix ViewPager onPageScroll & onPageSelected data precision problem
++ iOS fix ViewPager onPageScroll & onPageSelected data precision problem
 
 ### Bug Fixes
 
@@ -150,23 +167,17 @@
 
 ## Notable Changes
 
-+ Android 支持 v8 serialization
-> Android support v8 serialization
++ Android support v8 serialization
 
-+ Android ImageSpan 增加 onLoad 相关事件
-> Android add ImageSpan onLoad-related events
++ Android add ImageSpan onLoad-related events
 
-+ Android 修正 ViewPager onPageScroll 数据准确性问题
-> Android fix ViewPager onPageScroll data precision problem
++ Android fix ViewPager onPageScroll data precision problem
 
-+ iOS 修复 Animation 非线性插值器不生效问题
-> iOS fix Animation non-linear timing function type error 
++ iOS fix Animation non-linear timing function type error 
 
-+ setTimeout 和 setInterval 支持多参数传入
-> setTimeout and setInterval of TimerModule support multi arguments
++ setTimeout and setInterval of TimerModule support multi arguments
 
-+ hippy-vue 增加 placeholder 和 backgroundImage 本地路径支持
-> Hippy-Vue add local path support for placeholder & backgroundImage
++ Hippy-Vue add local path support for placeholder & backgroundImage
 
 ### Bug Fixes
 
@@ -204,14 +215,11 @@
 
 ## Notable Changes
 
-+ Hippy-Vue 增加 txt/span/img/a/label/p 元素 touch 事件
-> Hippy-Vue add txt/span/img/a/label/p element touch event
++ Hippy-Vue add txt/span/img/a/label/p element touch event
 
-+ Andorid/iOS 修复 resizeMode 为 "center" 时的显示问题
-> Fix problem when resizeMode set to 'center' on Android/iOS
++ Fix problem when resizeMode set to 'center' on Android/iOS
 
-+ Android 修复图片 DefaultSource 不显示问题
-> Fix image view default source display issues
++ Fix image view default source display issues
 
 ### Bug Fixes
 
@@ -234,11 +242,9 @@
 
 ## Notable Changes
 
-+ 构建脚本支持加载本地图片
-> build-scripts support to load local image
++ build-scripts support to load local image
 
-+ iOS: 优化重置 ScrollView 的 Subview 时的处理逻辑
-> iOS: Optimize process when reset scrollview's subview
++ iOS: Optimize process when reset scrollview's subview
 
 ### Bug Fixes
 
@@ -260,20 +266,15 @@
 
 ## Notable Changes
 
-+ 支持背景色和文字颜色过渡动画，使用说明请浏览指引[hippy-react](https://hippyjs.org/#/hippy-react/modules?id=animation) [hippy-vue](https://hippyjs.org/#/hippy-vue/external-components?id=animation)
-> Support background color & text color transition animation, view the guidance [hippy-react](https://hippyjs.org/#/hippy-react/modules?id=animation) [hippy-vue](https://hippyjs.org/#/hippy-vue/external-components?id=animation)
++ Support background color & text color transition animation, view the guidance [hippy-react](https://hippyjs.org/#/hippy-react/modules?id=animation) [hippy-vue](https://hippyjs.org/#/hippy-vue/external-components?id=animation)
 
-+ 在支持 promise 的 iOS 版本使用系统内置实现
-> Use internal promise for iOS promise-supported version
++ Use internal promise for iOS promise-supported version
 
-+ hippy-debug-server 增加多 MIME 支持
-> Support multi MIME of hippy-debug-server
++ Support multi MIME of hippy-debug-server
 
-+ 修复 Android PullHeader 相关问题
-> Fix Android PullHeader issues
++ Fix Android PullHeader issues
 
-+ 修复 iOS 动画 pause、resume 后导致无法播放问题
-> Fix iOS animation start problem after pause or resume is called
++ Fix iOS animation start problem after pause or resume is called
 
 ### Bug Fixes
 
@@ -321,8 +322,7 @@
 
 ## Notable Changes
 
-+ 动态加载增加 HTTP 模式支持，可全局或自定义选择每一个 bundle 的加载模式，参考[使用说明](https://hippyjs.org/#/guide/dynamic-import)
-> Add HTTP mode for dynamic import，support setting import mode for each JS bundle globally or respectively, view the [guidance](https://hippyjs.org/#/guide/dynamic-import)
++ Add HTTP mode for dynamic import，support setting import mode for each JS bundle globally or respectively, view the [guidance](https://hippyjs.org/#/guide/dynamic-import)
 
 ### Bug Fixes
 
@@ -357,14 +357,11 @@
 
 ## Notable Changes
 
-+ 兼容 Chrome v89 Dev Tools
-> Adaptation for v89 Chrome dev tools
++ Adaptation for v89 Chrome dev tools
 
-+ 增加 iOS onInterceptPullUpEvent 属性
-> Add onInterceptPullUpEvent property for iOS
++ Add onInterceptPullUpEvent property for iOS
 
-+ 修复 Hippy-Vue animation set 子动画不销毁问题
-> Fix Hippy-Vue children of animation set not destroy bug
++ Fix Hippy-Vue children of animation set not destroy bug
 
 ### Bug Fixes
 
@@ -389,8 +386,7 @@
 
 ## Notable Changes
 
-+ 避免jni方法不存在时crash
-> Avoid crash when the jni method does not exist
++ Avoid crash if jni method does not exist
 
 ### Bug Fixes
 
@@ -413,11 +409,9 @@
 
 ## Notable Changes
 
-+ Hippy-Vue 增加[Animation生命周期勾子和和处理函数](https://hippyjs.org/#/hippy-vue/external-components?id=animation)
-> Added Hippy-Vue Animation lifecycle hook and function
++ Add Hippy-Vue Animation lifecycle hook and function
 
-+ Android 增加ListView preloadNumber能力
-> Added onPreload for preloadItemNumber
++ Add onPreload for preloadItemNumber
 
 ### Bug Fixes
 * **android:** add onPreload for preloadItemNumber ([9d94837](https://github.com/Tencent/Hippy/commit/9d94837ed51c1ca46fa5db8fe548be014f99f30d))
@@ -437,13 +431,11 @@
 
 
 
-
 # 2021-03-02, Version 2.5.1(LTS)
 
 ## Notable Changes
 
-+ Android 增加ListView overScrollEnabled 属性
-> Added Android ListView overScrollEnabled support
++ Add Android ListView overScrollEnabled support
 
 ### Bug Fixes
 
@@ -464,14 +456,11 @@
 
 ## Notable Changes
 
-+ Android 增加图片高斯模糊和夜间模式能力
-> Added Android gaussian blur property to image; Added Android night mode support
++ Add Android gaussian blur property to image; Added Android night mode support
 
-+ Android 支持多module注册
-> Added Android register multi module name support
+> Add Android register multi module name support
 
-+ 修复终端图片、背景图、crash等一系列问题；修正hippy-react-web样式单位问题
-> Fixed image, backgroundImage，crash issues; Fixed style issue for hippy-react-web
+> Fix image, backgroundImage，crash issues; Fixed style issue for hippy-react-web
 
 ### Bug Fixes
 
@@ -521,11 +510,9 @@
 
 ## Notable Changes
 
-+ 增加 Hippy-React/Vue JS引擎（context）销毁时 [destroyInstance事件](https://hippyjs.org/#/hippy-react/native-event?id=%e9%94%80%e6%af%81%e4%ba%8b%e4%bb%b6)
-> Added Hippy-React/Vue destroyInstance event when JS engine or context is destroyed
++ Add Hippy-React/Vue destroyInstance event when JS engine or context is destroyed. [destroyInstance event](https://hippyjs.org/#/hippy-react/native-event?id=%e9%94%80%e6%af%81%e4%ba%8b%e4%bb%b6)
 
-+ 增加Android导航栏高度获取 [Hippy-React: navigatorBarHeight](https://hippyjs.org/#/hippy-react/modules?id=dimensions) ，[Hippy-Vue: navigatorBarHeight](https://github.com/Tencent/Hippy/blob/master/examples/hippy-vue-demo/src/components/native-demos/demo-vue-native.vue#L73) 
-> Added navigatorBarHeight on Android
++ Add navigatorBarHeight on Android [Hippy-React: navigatorBarHeight](https://hippyjs.org/#/hippy-react/modules?id=dimensions) ，[Hippy-Vue: navigatorBarHeight](https://github.com/Tencent/Hippy/blob/master/examples/hippy-vue-demo/src/components/native-demos/demo-vue-native.vue#L73)
 
 ### Bug Fixes
 
