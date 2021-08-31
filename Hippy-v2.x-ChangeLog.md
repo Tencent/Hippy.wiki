@@ -4,7 +4,7 @@
 
 + Support ui element module for devtools.
 
-+ Fixed linearGradient problems.
++ Fix linearGradient problems.
 
 + Fix cookie sync, no need to call removeSessionCookie.
 
@@ -32,7 +32,7 @@
 
 + Support to load native local image, including BackgroundImage and Image. [BackgroundImage](https://hippyjs.org/#/style/layout?id=backgroundimage) | [HippyReact Image](https://hippyjs.org/#/hippy-react/components?id=image) | [HippyVue Image](https://hippyjs.org/#/hippy-vue/components?id=img).
 
-+ Fix rgba format for linear-gradient parser
++ Fix rgba format for linear-gradient parser.
 
 + Fix Android RTL multiline text direction for ARABIC.
 
@@ -148,9 +148,9 @@
 
 ### Notable Changes
 
-+ Add console original JS api
++ Add console original JS api.
 
-+ iOS fix ViewPager onPageScroll & onPageSelected data precision problem
++ iOS fix ViewPager onPageScroll & onPageSelected data precision problem.
 
 ### Bug Fixes
 
@@ -167,17 +167,17 @@
 
 ### Notable Changes
 
-+ Android support v8 serialization
++ Android support v8 serialization.
 
-+ Android add ImageSpan onLoad-related events
++ Android add ImageSpan onLoad-related events.
 
-+ Android fix ViewPager onPageScroll data precision problem
++ Android fix ViewPager onPageScroll data precision problem.
 
-+ iOS fix Animation non-linear timing function type error 
++ iOS fix Animation non-linear timing function type error .
 
-+ setTimeout and setInterval of TimerModule support multi arguments
++ setTimeout and setInterval of TimerModule support multi arguments.
 
-+ Hippy-Vue add local path support for placeholder & backgroundImage
++ Hippy-Vue add local path support for placeholder & backgroundImage.
 
 ### Bug Fixes
 
@@ -215,11 +215,11 @@
 
 ### Notable Changes
 
-+ Hippy-Vue add txt/span/img/a/label/p element touch event
++ Hippy-Vue add txt/span/img/a/label/p element touch event.
 
-+ Fix problem when resizeMode set to 'center' on Android/iOS
++ Fix problem when resizeMode set to 'center' on Android/iOS.
 
-+ Fix image view default source display issues
++ Fix image view default source display issues.
 
 ### Bug Fixes
 
@@ -242,9 +242,9 @@
 
 ### Notable Changes
 
-+ build-scripts support to load local image
++ Build-scripts support to load local image.
 
-+ iOS: Optimize process when reset scrollview's subview
++ iOS optimize process when reset scrollview's subview.
 
 ### Bug Fixes
 
@@ -266,15 +266,15 @@
 
 ### Notable Changes
 
-+ Support background color & text color transition animation, view the guidance [hippy-react](https://hippyjs.org/#/hippy-react/modules?id=animation) [hippy-vue](https://hippyjs.org/#/hippy-vue/external-components?id=animation)
++ Support background color & text color transition animation, view the guidance [hippy-react](https://hippyjs.org/#/hippy-react/modules?id=animation) [hippy-vue](https://hippyjs.org/#/hippy-vue/external-components?id=animation).
 
-+ Use internal promise for iOS promise-supported version
++ Use internal promise for iOS promise-supported version.
 
-+ Support multi MIME of hippy-debug-server
++ Support multi MIME of hippy-debug-server.
 
-+ Fix Android PullHeader issues
++ Fix Android PullHeader issues.
 
-+ Fix iOS animation start problem after pause or resume is called
++ Fix iOS animation start problem after pause or resume is called.
 
 ### Bug Fixes
 
@@ -322,7 +322,7 @@
 
 ### Notable Changes
 
-+ Add HTTP mode for dynamic import，support setting import mode for each JS bundle globally or respectively, view the [guidance](https://hippyjs.org/#/guide/dynamic-import)
++ Add HTTP mode for dynamic import，support setting import mode for each JS bundle globally or respectively, view the [guidance](https://hippyjs.org/#/guide/dynamic-import).
 
 ### Bug Fixes
 
@@ -357,11 +357,11 @@
 
 ### Notable Changes
 
-+ Adaptation for v89 Chrome dev tools
++ Adaptation for v89 Chrome dev tools.
 
-+ Add onInterceptPullUpEvent property for iOS
++ Add onInterceptPullUpEvent property for iOS.
 
-+ Fix Hippy-Vue children of animation set not destroy bug
++ Fix Hippy-Vue children of animation set not destroy bug.
 
 ### Bug Fixes
 
@@ -386,7 +386,7 @@
 
 ### Notable Changes
 
-+ Avoid crash if jni method does not exist
++ Avoid crash if jni method does not exist.
 
 ### Bug Fixes
 
@@ -409,9 +409,9 @@
 
 ### Notable Changes
 
-+ Add Hippy-Vue Animation lifecycle hook and function
++ Add Hippy-Vue Animation lifecycle hook and function.
 
-+ Add onPreload for preloadItemNumber
++ Add onPreload for preloadItemNumber.
 
 ### Bug Fixes
 * **android:** add onPreload for preloadItemNumber ([9d94837](https://github.com/Tencent/Hippy/commit/9d94837ed51c1ca46fa5db8fe548be014f99f30d))
@@ -435,7 +435,7 @@
 
 ### Notable Changes
 
-+ Add Android ListView overScrollEnabled support
++ Add Android ListView overScrollEnabled support.
 
 ### Bug Fixes
 
@@ -456,11 +456,11 @@
 
 ### Notable Changes
 
-+ Add Android gaussian blur property to image; Added Android night mode support
++ Add Android gaussian blur property to image; Added Android night mode support.
 
-> Add Android register multi module name support
++ Add Android register multi module name support.
 
-> Fix image, backgroundImage，crash issues; Fixed style issue for hippy-react-web
++ Fix image, backgroundImage，crash issues; Fixed style issue for hippy-react-web.
 
 ### Bug Fixes
 
@@ -510,9 +510,9 @@
 
 ### Notable Changes
 
-+ Add Hippy-React/Vue destroyInstance event when JS engine or context is destroyed. [destroyInstance event](https://hippyjs.org/#/hippy-react/native-event?id=%e9%94%80%e6%af%81%e4%ba%8b%e4%bb%b6)
++ Add Hippy-React/Vue destroyInstance event when JS engine or context is destroyed. [destroyInstance event](https://hippyjs.org/#/hippy-react/native-event?id=%e9%94%80%e6%af%81%e4%ba%8b%e4%bb%b6).
 
-+ Add navigatorBarHeight on Android [Hippy-React: navigatorBarHeight](https://hippyjs.org/#/hippy-react/modules?id=dimensions) ，[Hippy-Vue: navigatorBarHeight](https://github.com/Tencent/Hippy/blob/master/examples/hippy-vue-demo/src/components/native-demos/demo-vue-native.vue#L73)
++ Add navigatorBarHeight on Android [Hippy-React: navigatorBarHeight](https://hippyjs.org/#/hippy-react/modules?id=dimensions) ，[Hippy-Vue: navigatorBarHeight](https://github.com/Tencent/Hippy/blob/master/examples/hippy-vue-demo/src/components/native-demos/demo-vue-native.vue#L73).
 
 ### Bug Fixes
 
