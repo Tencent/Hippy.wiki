@@ -2,19 +2,19 @@
 
 ### Notable Changes
 
-+ Android use Number Wrapper for type conversion to be compatible with v8 transfer int to Long
++ Android use Number Wrapper for type conversion to be compatible with v8 transfer int to Long.
 
-+ Android linearGradient needs >= 2 number of colors
++ Android linearGradient needs >= 2 number of colors.
 
-+ Android add DevMemu module for reload
++ Android add DevMemu module for reload.
 
-+ Android callNative removes init flag limit
++ Android callNative removes init flag limit.
 
-+ iOS fix wrong zposition for section view
++ iOS fix wrong zposition for section view.
 
-+ HippyReact add unhideInstance api in hostconfig to be compatible with React.lazy usage
++ HippyReact add unhideInstance api in hostconfig to be compatible with React.lazy usage.
 
-+ HippyReact compatible for react 17 in next hippy version
++ HippyReact compatible for react 17 in next hippy version.
 
 ### Bug Fixes
 
