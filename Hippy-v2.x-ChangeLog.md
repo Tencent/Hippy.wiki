@@ -46,7 +46,7 @@
 
 ### Notable Changes
 
-+ Android use Number Wrapper for type conversion to be compatible with v8 transfer int to Long.
++ Android use Number Wrapper for type conversion to be compatible with v8 int to long feature.
 
 + Android linearGradient needs >= 2 number of colors.
 
