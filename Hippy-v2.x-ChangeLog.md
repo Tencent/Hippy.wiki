@@ -4,7 +4,7 @@
 
 + Update React 17.
 
-+ Add [Text Shadow](https://hippyjs.org/#/style/appearance?id=textshadowoffset)
++ Add [Text Shadow](https://hippyjs.org/#/style/appearance?id=textshadowoffset).
 
 + Separate console & ConsoleModule to fix js stack trace problem in inspector. More Details please check [Log introduction](https://hippyjs.org/#/guide/console).
 
