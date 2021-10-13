@@ -6,7 +6,7 @@
 
 + Add [Text Shadow](https://hippyjs.org/#/style/appearance?id=textshadowoffset)
 
-+ Separate console & ConsoleModule to fix js stack trace problem in inspector. More Details please check [Log intro](https://hippyjs.org/#/guide/console)
++ Separate console & ConsoleModule to fix js stack trace problem in inspector. More Details please check [Log introduction].(https://hippyjs.org/#/guide/console)
 
 ### Features
 
