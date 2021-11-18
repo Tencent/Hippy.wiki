@@ -4,7 +4,7 @@
 
 + Add JSI(Javascript Interface) module. More details please check [introduction](https://hippyjs.org/#/guide/jsi).
 
-+ HippyReact and HippyVue improv remove node performance.
++ HippyReact and HippyVue improve remove node performance.
 
 + HippyVue fixed measureInAppWindow issue.
 
