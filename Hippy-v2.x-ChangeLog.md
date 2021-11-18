@@ -6,9 +6,9 @@
 
 + HippyReact and HippyVue improve removing node performance.
 
-+ HippyVue fixed measureInAppWindow issue.
++ HippyVue fix measureInAppWindow problem.
 
-+ Android fix scroll view onScroll contentOffset problem in paging mode .
++ Android fix ScrollView onScroll contentOffset problem in paging mode.
 
 + HippyCore fix debug mode uncaught exception bug.
 
