@@ -4,15 +4,15 @@
 
 + HippyReact support event [capture](https://hippyjs.org/#/hippy-react/gesture?id=%e4%ba%8b%e4%bb%b6%e6%8d%95%e8%8e%b7) and bubbling phase and [Event instance](https://hippyjs.org/#/hippy-react/gesture?id=%e4%ba%8b%e4%bb%b6%e5%86%92%e6%b3%a1) with attribute target, currentTarget and stopPropagation.
 
-+ HippyReact/HippyVue add VDOM cache to improve event notification performance
++ HippyReact/HippyVue add VDOM cache to improve event notification performance.
 
-+ iOS add chrome dev debug ability
++ iOS add chrome dev debug ability.
 
-+ Android add componentName to EngineContext
++ Android add componentName to EngineContext.
 
-+ Android add JNI numeric cast function with boundary check
++ Android add JNI numeric cast function with boundary check.
 
-+ C-Core disable rtti and c++ exception
++ C-Core disable rtti and c++ exception.
 
 
 ### Bug Fixes
