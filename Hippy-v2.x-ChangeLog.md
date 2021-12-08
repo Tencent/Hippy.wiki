@@ -1,3 +1,13 @@
+# 2021-12-09, Version 2.11.3(LTS)
+
+### Notable Changes
+
++ HippyReact fix node update too frequently on event handler changed
+
+### Bug Fixes
+
+* **hippy-react:** don't update node on event handler changed ([0be2968](https://github.com/Tencent/Hippy/commit/0be2968656b6d103492f23c6ee2176baee97b2dc))
+
 # 2021-12-06, Version 2.11.2(LTS)
 
 ### Notable Changes
