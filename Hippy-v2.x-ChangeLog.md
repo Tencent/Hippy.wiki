@@ -1,3 +1,14 @@
+# 2021-12-10, Version 2.11.4(LTS)
+
+### Notable Changes
+
++ HippyReact perf react update logic
+
+### Bug Fixes
+
+* **hippy-react:** perf react update logic
+ ([7d43913](https://github.com/Tencent/Hippy/commit/7d439133afdbb09549250ec71b3b2b14fbb5a215))
+
 # 2021-12-09, Version 2.11.3(LTS)
 
 ### Notable Changes
