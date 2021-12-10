@@ -2,7 +2,7 @@
 
 ### Notable Changes
 
-+ HippyReact perf react update logic
++ HippyReact improve side effect update performance
 
 ### Bug Fixes
 
