@@ -2,7 +2,7 @@
 
 ### Notable Changes
 
-+ Android set text cursor of input for android 12 & JS Add caret color parser.
++ Android set text cursor of input for android 12 & JS add caret color parser.
 
 + HippyReact adjust event capture stopPropagation to W3C standards.
 
