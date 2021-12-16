@@ -2,9 +2,9 @@
 
 ### Notable Changes
 
-+ Android set text cursor of input for android 12 & JS add caret color parser. [HippyReact TextInput](https://hippyjs.org/#/hippy-react/components?id=textinput) | [HippyVue input](https://hippyjs.org/#/hippy-vue/components?id=input)
++ Android set text cursor of input for android 12 & JS add caret color parser. [HippyReact TextInput](https://hippyjs.org/#/hippy-react/components?id=textinput) | [HippyVue input](https://hippyjs.org/#/hippy-vue/components?id=input).
 
-+ HippyReact adjust event capture stopPropagation to W3C standards.
++ HippyReact adjust event capture stopPropagation to W3C standards. [HippyReact EventCapture](https://hippyjs.org/#/hippy-react/gesture?id=%e4%ba%8b%e4%bb%b6%e6%8d%95%e8%8e%b7).
 
 + HippyReact compatible for react18.
 
