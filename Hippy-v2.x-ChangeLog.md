@@ -1,3 +1,13 @@
+# 2021-12-23, Version 2.11.6(LTS)
+
+### Notable Changes
+
++ iOS fix gain moduleName error for jsi.
+
+### Bug Fixes
+
+* **ios:** fix gain moduleName error for jsi ([66eeb15](https://github.com/Tencent/Hippy/tree/master/examples/hippy-react-demo/commit/66eeb151f137e11a2b26ec4c61d4dd2ce1198bec))
+
 # 2021-12-15, Version 2.11.5(LTS)
 
 ### Notable Changes
