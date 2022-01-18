@@ -10,6 +10,8 @@
 
 + Android fix NetInfoModule memory leak.
 
++ Android add setMetrics to PixelUtil.
+
 ### Bug Fixes
 
 * **android:** add setMetrics to PixelUtil ([40af198](https://github.com/Tencent/Hippy/commit/40af198c7ec0d67ff920b1b6d1585f33f29b048b))
