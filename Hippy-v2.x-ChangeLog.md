@@ -1,3 +1,20 @@
+# 2022-01-25, Version 2.12.2(LTS)
+
+### Notable Changes
+
++ HippyVue support 'loop' value for animation repeatCount attribute.
+
++ HippyReact fixed network-info wrong stored listener.
+
+### Bug Fixes
+
+* **hippy-react:** fixed network-info wrong stored listener ([e3926d9](https://github.com/Tencent/Hippy/commit/e3926d9582e0a15eea15ac721e620aeac20fa9cc))
+
+
+### Features
+
+* **hippy-vue:** support value for anim repeatCount ([4c7ede7](https://github.com/Tencent/Hippy/commit/4c7ede7453aa4922d7ec9e4e904dbd5124ef403f))
+
 # 2022-01-18, Version 2.12.1(LTS)
 
 ### Notable Changes
