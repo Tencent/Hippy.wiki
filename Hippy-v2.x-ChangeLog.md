@@ -4,7 +4,7 @@
 
 + HippyVue support 'loop' value for animation repeatCount attribute.
 
-+ HippyReact fixed network-info wrong stored listener.
++ HippyReact fix network-info wrong stored listener.
 
 ### Bug Fixes
 
