@@ -1,10 +1,12 @@
-# 2022-01-25, Version 2.12.2(LTS)
+# 2022-01-26, Version 2.12.2(LTS)
 
 ### Notable Changes
 
 + HippyVue support 'loop' value for animation repeatCount attribute.
 
 + HippyReact fix network-info wrong stored listener.
+
++ iOS fix JSI error & enable turbo by default.
 
 ### Bug Fixes
 
@@ -13,7 +15,8 @@
 
 ### Features
 
-* **hippy-vue:** support value for anim repeatCount ([4c7ede7](https://github.com/Tencent/Hippy/commit/4c7ede7453aa4922d7ec9e4e904dbd5124ef403f))
+* **hippy-vue:** support  value for anim repeatCount ([4c7ede7](https://github.com/Tencent/Hippy/commit/4c7ede7453aa4922d7ec9e4e904dbd5124ef403f))
+* **ios:** 1.default enable turbo, 2.fix package jsi error ([#1475](https://github.com/Tencent/Hippy/issues/1475)) ([47ba8d1](https://github.com/Tencent/Hippy/commit/47ba8d133f7495b6a176f7f0b23fa5dcd01e037d))
 
 # 2022-01-18, Version 2.12.1(LTS)
 
