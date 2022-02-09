@@ -2,7 +2,7 @@
 
 ### Notable Changes
 
-+ iOS Chrome DevTools add Element color display.
++ iOS Chrome DevTools support Element color display.
 
 + iOS WebSocket url add hash and close with code and reason, and support to parse WebSocket url from bundle url for remote debug.
 
